@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Minha Única ❤️</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Great+Vibes&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Overlay de carregamento/misterio -->
+    <div id="intro-screen">
+        <div class="intro-content">
+            <h1 class="fade-in">Prepare seu coração...</h1>
+            <button id="start-btn">Entrar no meu mundo ❤️</button>
+        </div>
+    </div>
+
+    <!-- Container para Música do YouTube (Invisível) -->
+    <div id="youtube-player"></div>
+
+    <!-- Container Principal -->
+    <div id="main-container" class="hidden">
+        <div id="particles-js"></div>
+        <div id="hearts-container"></div>
+
+        <main class="content-wrapper">
+            <!-- Seção 1: Poesia/Dedicatória -->
+            <section id="poetry-section" class="active">
+                <div class="glass-card">
+                    <h2 class="title-glow">Nicolly</h2>
+                    <p class="poem-line">Em um mundo de bilhões...</p>
+                    <p class="poem-line">Meus olhos só conseguem ver <span>você</span>.</p>
+                    <p class="poem-line">Você não é apenas especial,</p>
+                    <p class="poem-line">você é a <span>única</span> razão do meu sorriso.</p>
+                    <button class="next-btn" onclick="nextSection('gallery-section')">Nossos Momentos...</button>
+                </div>
+            </section>
+
+            <!-- Seção 2: Galeria de Fotos Automática -->
+            <section id="gallery-section" class="hidden">
+                <div class="glass-card">
+                    <h2 class="romantic-subtitle">Nossas Memórias...</h2>
+                    
+                    <div class="slideshow-container">
+                        <div class="polaroid dynamic-polaroid" id="active-polaroid">
+                            <img src="fotos/foto1.jpg" id="gallery-img" alt="Nosso momento">
+                            <p id="gallery-text"></p>
+                        </div>
+                    </div>
+
+                    <button id="proceed-to-animation" class="next-btn hidden" onclick="nextSection('animation-section')">E o que eu mais quero te dizer...</button>
+                </div>
+            </section>
+
+            <!-- Seção 3: Proposta Cinemática -->
+            <section id="animation-section" class="hidden">
+                <div class="glass-card">
+                    <h3 class="romantic-subtitle">Nossa Promessa...</h3>
+                    
+                    <div class="video-frame">
+                        <video id="couple-video" controls>
+                            <source src="fotos/nosso_video.mp4" type="video/mp4">
+                            Seu navegador não suporta vídeos.
+                        </video>
+                        <div class="video-overlay"></div>
+                    </div>
+
+                    <div id="final-question" class="hidden">
+                        <div class="typewriter-text" id="proposal-text-type"></div>
+                        <div class="btns-container hidden" id="final-btns">
+                            <button id="yes-btn">SIM, mil vezes sim! ❤️</button>
+                            <button id="no-btn">Deixa eu pensar... (sqn)</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
